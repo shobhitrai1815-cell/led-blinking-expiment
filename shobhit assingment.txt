@@ -1,45 +1,11 @@
-led blinking all codes
-trial 1
-FOR 1 SEC HIGH AND 1 SEC LOW
+Name: Shobhit
 
-void setup() {
-  pinMode(8, OUTPUT);
-}
+LED Blink Experiment
 
-void loop() {
-  digitalWrite(8, HIGH);
-  delay(1000); 
-  digitalWrite(8, LOW);
-  delay(1000);
-}
+Question 1 A short note describing what changed when the delay values were modified
 
+When we changed the delay time in the code the blinking speed of the LED changed right away when we put a small delay number the LED turned ON and OFF very fast and when the number was very small it almost looked like it stayed lit all the time when we put a big delay number the LED blinked very slow and stayed ON and OFF longer and using different ON and OFF times changed the whole blink pattern
 
+Question 2 Why is a resistor connected in series with the LED?
 
-FOR 0.5 SEC HIGH AND 0.5 SEC LOW
-
-void setup() {
-  pinMode(8, OUTPUT);
-}
-
-void loop() {
-  digitalWrite(8, HIGH);
-  delay(500); 
-  digitalWrite(8, LOW);
-  delay(500);
-}
-
-
-
-
-FOR 0.2 SEC HIGH AND 0.2 SEC LOW
-
-void setup() {
-  pinMode(8, OUTPUT);
-}
-
-void loop() {
-  digitalWrite(8, HIGH);
-  delay(200); 
-  digitalWrite(8, LOW);
-  delay(200);
-}
+We connect a resistor in series with the LED to control and limit the flow of electric current because an LED can only take a very small amount of current once it turns on it cannot stop extra current by itself so without a resistor too much current flows through the LED which makes it get very hot and burn out very fast the resistor keeps the current at a safe level and also protects the board from getting damaged
