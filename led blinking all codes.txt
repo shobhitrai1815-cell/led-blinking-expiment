@@ -1,0 +1,45 @@
+led blinking all codes
+trial 1
+FOR 1 SEC HIGH AND 1 SEC LOW
+
+void setup() {
+  pinMode(8, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(8, HIGH);
+  delay(1000); 
+  digitalWrite(8, LOW);
+  delay(1000);
+}
+
+
+
+FOR 0.5 SEC HIGH AND 0.5 SEC LOW
+
+void setup() {
+  pinMode(8, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(8, HIGH);
+  delay(500); 
+  digitalWrite(8, LOW);
+  delay(500);
+}
+
+
+
+
+FOR 0.2 SEC HIGH AND 0.2 SEC LOW
+
+void setup() {
+  pinMode(8, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(8, HIGH);
+  delay(200); 
+  digitalWrite(8, LOW);
+  delay(200);
+}
